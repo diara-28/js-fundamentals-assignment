@@ -25,7 +25,7 @@ console.log(currentYear)
 
 // template literal
 
- let introduction = 'My name is ${fullname} and i am ${age} years old.';
+ let introduction = `My name is ${fullName} and i am ${age} years old.`;
  console.log(introduction)
 
 
